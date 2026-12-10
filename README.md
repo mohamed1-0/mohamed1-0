@@ -34,18 +34,6 @@ I believe in understanding the fundamentals before chasing the tools.
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamed1-0&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00D9FF&amp;text_color=EAF7FF&amp;icon_color=38BDF8&amp;rank_icon=github" alt="GitHub Stats" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed1-0&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00D9FF&amp;text_color=EAF7FF" alt="Top Languages" />
-
-</div>
-
----
-
 ### Contribution Activity
 
 <div align="center">
